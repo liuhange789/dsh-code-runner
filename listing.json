@@ -1,0 +1,19 @@
+{
+  "name": "dsh-code-runner",
+  "displayName": { "en": "Code Runner", "zh": "代码即时运行" },
+  "tagline": {
+    "en": "Run a JS snippet right in the chat — console capture, return value, 3s timeout, sandboxed.",
+    "zh": "在对话里直接跑 JS 片段：捕获输出、返回结果、3 秒超时、沙箱隔离"
+  },
+  "description": {
+    "en": "Run JavaScript snippets inside the chat: captures console.log/info/warn/error, returns the value, enforces a 3s hard timeout (max 5s) and runs in a node:vm context inside a short-lived child process with no require, process, file system or network globals. Also syntax-checks code without running it. No config, no API key.",
+    "zh": "在对话里直接运行 JavaScript 片段：捕获 console.log/info/warn/error 输出、返回计算结果、3 秒硬超时（最长 5 秒），在独立子进程的 node:vm 上下文中执行，不暴露 require、process、文件系统或网络全局对象；另提供只查语法不执行的校验工具。零配置、零密钥。"
+  },
+  "tags": ["dsh", "code", "runner", "javascript", "sandbox", "developer"],
+  "tools": ["code_run_js", "code_check_syntax"],
+  "commands": ["run"],
+  "install": "dsh plugin --profile web add dsh-code-runner",
+  "compat": { "dsh": ">=0.2.2-rc.5 <0.3.0", "node": ">=20", "l5": true },
+  "license": "MIT",
+  "price": 0
+}

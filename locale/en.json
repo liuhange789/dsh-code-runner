@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Code Runner",
+    "description": "Run JavaScript snippets inside the chat: console.log capture, return value, 3s hard timeout, node:vm sandbox without require/process/network."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "代码即时运行",
+    "description": "在对话里直接运行 JavaScript 片段：捕获 console.log、返回结果、3 秒硬超时、node:vm 沙箱（无 require/process/网络）。"
+  }
+}
