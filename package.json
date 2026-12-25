@@ -1,15 +1,27 @@
 {
   "name": "dsh-code-runner",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Run JavaScript snippets inside the chat: console.log capture, return value, 3s hard timeout and a node:vm sandbox with no require/process/network. No config, no API key.",
-  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "code", "runner", "javascript", "sandbox", "vm", "eval", "代码运行"],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "code",
+    "runner",
+    "javascript",
+    "sandbox",
+    "vm",
+    "eval",
+    "代码运行"
+  ],
   "author": "liuhange",
   "license": "MIT",
   "type": "module",
   "main": "./lib/index.js",
   "exports": {
     ".": "./lib/index.js",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./client": "./lib/client.js"
   },
   "files": [
     "lib",
@@ -23,6 +35,12 @@
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "slots"
+      ]
     }
   },
   "scripts": {
@@ -45,6 +63,6 @@
   },
   "publishConfig": {
     "access": "public",
-    "provenance": true
+    "provenance": false
   }
 }
